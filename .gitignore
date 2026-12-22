@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.venv/
+.env
+data/
+models/
+results/dashboard_runs/
+results/archive_runs/
