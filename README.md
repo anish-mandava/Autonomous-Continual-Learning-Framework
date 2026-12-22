@@ -1,4 +1,4 @@
-# PhoenixML — Autonomous Continual Learning Framework
+#Autonomous Continual Learning Framework
 
 **A self-healing machine learning prototype that detects concept drift, adapts deployed neural networks, and reuses previously learned models when concepts recur.**
 
