@@ -2,9 +2,9 @@
 
 **A self-healing machine learning prototype that detects concept drift, adapts deployed neural networks, and reuses previously learned models when concepts recur.**
 
-PhoenixML investigates a practical ML engineering problem: how can a model maintain predictive reliability when the relationship between its inputs and targets changes after deployment?
+prototype investigates a practical ML engineering problem: how can a model maintain predictive reliability when the relationship between its inputs and targets changes after deployment?
 
-The project combines statistical monitoring, continual learning, champion–challenger validation, a versioned model archive, and an interactive Voilà dashboard. Rather than retraining on a fixed schedule, PhoenixML monitors prediction errors and chooses whether to retrain or restore an archived model based on newly observed labeled data.
+The project combines statistical monitoring, continual learning, champion–challenger validation, a versioned model archive, and an interactive Voilà dashboard. Rather than retraining on a fixed schedule, the prototype monitors prediction errors and chooses whether to retrain or restore an archived model based on newly observed labeled data.
 
 > **Detect. Adapt. Remember. Recover.**
 
@@ -28,7 +28,7 @@ Conventional supervised learning often assumes that the relationship learned dur
 P_{\mathrm{train}}(Y\mid X) \neq P_{\mathrm{stream}}(Y\mid X)
 ```
 
-PhoenixML creates a controllable, nonstationary classification environment in which the distribution of the input features stays fixed while the decision boundary changes over time. The simulator supports abrupt, gradual, incremental, and recurring drift.
+Prototype creates a controllable, nonstationary classification environment in which the distribution of the input features stays fixed while the decision boundary changes over time. The simulator supports abrupt, gradual, incremental, and recurring drift.
 
 The deployed model predicts each incoming observation before its label becomes available to the learning mechanism. Prediction errors then feed a monitoring system, which can trigger adaptation without access to the simulator's true drift onset or concept identity.
 
